@@ -129,6 +129,16 @@ Order: 01 Home → 02 Search → 03 Area → 04 Route → 05 Light mode.
 
 `appstore/search-result.png` shows how the listing will look in App Store search on a 6.1"/6.3" iPhone (393 pt wide, measured: name 102 pt and subtitle at 13 pt both fit the ~190 pt text area) (icon, name, subtitle, first three screenshots); `search-result-preview.png` is the same on a full phone screen. `appstore/header.png` is a wide banner for the website and social posts. The App Store doesn't show a header in search results; it shows the icon, name, subtitle and the first three screenshots, so the screenshot headlines are sized (45 pt on the canvas) to stay readable as small thumbnails.
 
+### Creative assets (Apple's new product page header and search results art)
+Specs from Apple's [Creative assets specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications). No alpha channel in either file.
+
+| Placement | File | Size | Apple's spec | Safe area |
+|---|---|---|---|---|
+| Product page header | `appstore/creative/product-page-header.png` | 3840 × 1646 PNG | 21:9, 3840 × 1646, .png | icon, name and tagline sit inside 1646 × 661 at (1097, 493) |
+| Search results | `appstore/creative/search-results.png` | 3840 × 2560 PNG | 3:2, 1920 × 1280 to 3840 × 2560 | text sits inside 2168 × 1030 at (836, 765) |
+
+Outside the safe area there are only phones, which can be cropped on smaller screens. The `*-safe-area-check.png` files show the safe area as a dashed box.
+
 ### App Review Information
 - Sign-in required: **No**
 - Contact: your name, phone and email
