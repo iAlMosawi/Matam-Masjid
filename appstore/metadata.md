@@ -127,7 +127,7 @@ Upload the five files in `appstore/screenshots/iphone-6.9/` (1320 × 2868, the i
 
 Order: 01 Home → 02 Search → 03 Area → 04 Route → 05 Light mode.
 
-`appstore/search-result-preview.png` shows how the listing will look in App Store search (icon, name, subtitle, first three screenshots).
+`appstore/search-result.png` shows how the listing will look in App Store search (icon, name, subtitle, first three screenshots); `search-result-preview.png` is the same on a full phone screen. `appstore/header.png` is a wide banner for the website, social posts, or Apple's featuring nomination.
 
 ### App Review Information
 - Sign-in required: **No**

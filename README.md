@@ -1,3 +1,5 @@
+![لوكيشن المآتم](appstore/header.png)
+
 # لوكيشن المآتم | MatamMaps (public site and store assets)
 
 Public pages and App Store material for the MatamMaps iPhone app. The app's source code is kept in a separate private repository.
@@ -9,7 +11,9 @@ Public pages and App Store material for the MatamMaps iPhone app. The app's sour
 | Support | `support.html` | https://ialmosawi.github.io/matammaps/support.html |
 | App Store Connect text (Arabic + English) | `appstore/metadata.md` | |
 | Screenshots, 6.9" (1320 × 2868) | `appstore/screenshots/iphone-6.9/` | |
-| Search-result preview | `appstore/search-result-preview.png` | |
+| Header banner (2400 × 800) | `appstore/header.png` | |
+| App Store search result | `appstore/search-result.png` (card) and `appstore/search-result-preview.png` (full phone screen) | |
+| Social share image (1200 × 630) | `assets/og.png` | |
 
 ## Turn on GitHub Pages
 Settings › Pages › Build and deployment › Source: **Deploy from a branch**, Branch: **main**, Folder: **/ (root)** › Save. The URLs above work a minute later.
