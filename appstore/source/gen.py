@@ -212,3 +212,36 @@ body{{width:393px;height:852px;overflow:hidden;background:#000;color:#fff;font-f
 </body></html>"""
 open(f"{out}/preview.html", "w").write(prev)
 print("ok", len(areas))
+
+# ---- iPad 13" (2064 x 2752 = 1032 x 1376 css @2x) ----
+IPAD = """
+html,body{width:1032px;height:1376px}
+.hd{top:70px;left:60px;right:60px}
+.hd h1{font-size:64px}
+.hd p{font-size:24px;margin-top:12px}
+.phone{top:400px;width:900px;height:1200px;margin-left:-450px;border-radius:44px;padding:16px}
+.scr{width:868px;height:1168px;border-radius:30px}
+.ui{width:640px;height:862px;transform:scale(1.35625)}
+.island{display:none}
+.sb{padding:6px 28px 0;height:36px;font-size:15px}
+.grid{grid-template-columns:repeat(4,1fr)}
+.sheet{top:60px;left:40px;right:40px;bottom:40px;border-radius:16px}
+.home{width:300px;margin-left:-150px}
+"""
+def ipad_page(theme, h1, sub, body):
+    return page(theme, h1, sub, body).replace("</style>", IPAD + "</style>")
+def ipad_home(): 
+    cells = "".join(f'<div class="area"><b>{a}</b><span>{n} مأتم</span></div>' for a, n in areas[:16])
+    return home_body().replace(home_body().split('<div class="grid">')[1].split('</div></div>')[0] if False else "", "").replace(
+        "".join(f'<div class="area"><b>{a}</b><span>{n} مأتم</span></div>' for a, n in areas[:12]), cells)
+def ipad_list(body_fn, extra):
+    return body_fn()
+SH = [
+ ("dark", "كل مآتم البحرين<br><em>في مكان واحد</em>", f"أكثر من 500 مأتم في {len(areas)} منطقة", ipad_home()),
+ ("dark", "ابحث بالاسم<br><em>ولو بدون همزة</em>", "بحث عربي ذكي يفهم طريقة كتابتك", search_body().replace('[:7]', '')),
+ ("dark", "تصفّح حسب<br><em>المنطقة</em>", "وصفِّ المآتم: رجال أو نساء", area_body()),
+ ("dark", "شاهد الطريق<br><em>ومدة الوصول</em>", "ثم ابدأ القيادة بضغطة واحدة", sheet_body().replace(home_body(), ipad_home())),
+ ("light", "فاتح أو داكن<br><em>كما تحب</em>", "ويعمل حتى بدون إنترنت", ipad_home()),
+]
+for i, (t, h, s, b) in enumerate(SH, 1):
+    open(f"{out}/ipad-{i}.html", "w").write(ipad_page(t, h, s, b))
