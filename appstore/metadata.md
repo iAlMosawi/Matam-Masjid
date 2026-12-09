@@ -9,7 +9,7 @@ Pages (privacy, support, marketing) are in this public repo and served by GitHub
 
 | Field | Value |
 |---|---|
-| Name (30) | `لوكيشن المآتم \| MatamMaps` (25) |
+| Name (30) | `لوكيشن المآتم` (13). Kept short so it shows in full in search results; a longer name is cut to "لوكيشن المآتم \| Mat…" on a normal iPhone |
 | Subtitle (30) | `دليل مآتم البحرين وطريقك إليها` (30) |
 | Bundle ID | `com.matammaps.app` |
 | SKU | whatever you used when creating the record (e.g. `matammaps-001`) |
@@ -22,7 +22,7 @@ Pages (privacy, support, marketing) are in this public repo and served by GitHub
 ### English (U.K. or U.S.) localization: add it so English searches find the app
 | Field | Value |
 |---|---|
-| Name | `MatamMaps: Bahrain Matams` (25) |
+| Name | `MatamMaps` (9). Short for the same reason |
 | Subtitle | `Find and drive to any majlis` (28) |
 
 ---
@@ -97,9 +97,9 @@ Data from matammaps.com.
 ```
 
 ### Keywords (100, comma-separated, no spaces; words already in the name are left out)
-**Arabic** (95)
+**Arabic** (98; includes `matammaps` so the English brand name still finds the Arabic listing)
 ```
-مأتم,حسينية,البحرين,عاشوراء,محرم,مجلس,مجالس,خريطة,موقع,منطقة,نساء,رجال,اتجاهات,عزاء,منبر,محاضرة
+مأتم,حسينية,البحرين,عاشوراء,محرم,مجلس,مجالس,خريطة,موقع,منطقة,نساء,رجال,اتجاهات,عزاء,منبر,matammaps
 ```
 **English** (99)
 ```
@@ -127,7 +127,7 @@ Upload the five files in `appstore/screenshots/iphone-6.9/` (1320 × 2868, the i
 
 Order: 01 Home → 02 Search → 03 Area → 04 Route → 05 Light mode.
 
-`appstore/search-result.png` shows how the listing will look in App Store search (icon, name, subtitle, first three screenshots); `search-result-preview.png` is the same on a full phone screen. `appstore/header.png` is a wide banner for the website, social posts, or Apple's featuring nomination.
+`appstore/search-result.png` shows how the listing will look in App Store search on a 6.1"/6.3" iPhone (393 pt wide, measured: name 102 pt and subtitle at 13 pt both fit the ~190 pt text area) (icon, name, subtitle, first three screenshots); `search-result-preview.png` is the same on a full phone screen. `appstore/header.png` is a wide banner for the website and social posts. The App Store doesn't show a header in search results; it shows the icon, name, subtitle and the first three screenshots, so the screenshot headlines are sized (45 pt on the canvas) to stay readable as small thumbnails.
 
 ### App Review Information
 - Sign-in required: **No**

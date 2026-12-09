@@ -39,11 +39,11 @@ BASE = """
 html,body{width:440px;height:956px;overflow:hidden}
 body{font-family:"Noto Sans Arabic",sans-serif;direction:rtl;color:#fff;position:relative;
  background:radial-gradient(120% 70% at 50% 0%,#1E2B45 0%,#0B1220 60%,#070C16 100%)}
-.hd{position:absolute;top:58px;left:28px;right:28px;text-align:center}
-.hd h1{font-family:"Noto Kufi Arabic";font-weight:800;font-size:31px;line-height:1.35;color:#fff;letter-spacing:0}
+.hd{position:absolute;top:50px;left:22px;right:22px;text-align:center}
+.hd h1{font-family:"Noto Kufi Arabic";font-weight:800;font-size:45px;line-height:1.28;color:#fff;letter-spacing:0}
 .hd h1 em{font-style:normal;color:#E2C98F}
-.hd p{font-family:"Noto Kufi Arabic";font-weight:500;font-size:16px;color:#AEB9CE;margin-top:8px}
-.phone{position:absolute;top:218px;left:50%;width:372px;height:806px;margin-left:-186px;border-radius:58px;
+.hd p{font-family:"Noto Kufi Arabic";font-weight:500;font-size:18px;color:#AEB9CE;margin-top:8px}
+.phone{position:absolute;top:262px;left:50%;width:372px;height:806px;margin-left:-186px;border-radius:58px;
  background:#05080F;padding:11px;box-shadow:0 0 0 2px #3A4660,0 30px 80px rgba(0,0,0,.6)}
 .scr{width:350px;height:784px;border-radius:47px;overflow:hidden;position:relative;background:var(--bg);color:var(--text)}
 .ui{width:393px;height:880px;transform:scale(.8906);transform-origin:top right;position:absolute;top:0;right:0}
@@ -181,34 +181,33 @@ SHOTS = [
 for i, (t, h, s, b) in enumerate(SHOTS, 1):
     open(f"{out}/shot-{i}.html", "w").write(page(t, h, s, b))
 
+NAME = sys.argv[3] if len(sys.argv) > 3 else "لوكيشن المآتم"
+SUB = sys.argv[4] if len(sys.argv) > 4 else "دليل مآتم البحرين وطريقك إليها"
 # App Store search-result preview (how the listing appears when someone searches)
 prev = f"""<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
-body{{width:440px;height:956px;overflow:hidden;background:#000;color:#fff;font-family:"Noto Sans Arabic",sans-serif}}
-.sb{{height:54px;display:flex;justify-content:space-between;align-items:center;padding:6px 34px 0;font-weight:700;font-size:17px;direction:ltr;font-family:-apple-system,"Noto Sans",sans-serif}}
+body{{width:393px;height:852px;overflow:hidden;background:#000;color:#fff;font-family:"Noto Sans Arabic",sans-serif;position:relative}}
+.sb{{height:54px;display:flex;justify-content:space-between;align-items:center;padding:6px 30px 0;font-weight:700;font-size:17px;direction:ltr;font-family:-apple-system,"Noto Sans",sans-serif}}
 .top{{padding:6px 16px 10px;display:flex;gap:10px;align-items:center}}
-.sf{{flex:1;height:38px;border-radius:11px;background:#1C1C1E;display:flex;align-items:center;gap:7px;padding:0 9px;font-size:17px}}
+.sf{{flex:1;height:36px;border-radius:10px;background:#1C1C1E;display:flex;align-items:center;gap:7px;padding:0 9px;font-size:17px}}
 .sf svg{{color:#8E8E93}}
 .cancel{{color:#0A84FF;font-size:17px}}
-.res{{padding:8px 20px}}
+.res{{padding:10px 20px}}
 .app{{display:flex;gap:12px;align-items:center}}
-.app img{{width:62px;height:62px;border-radius:14px;border:.5px solid #333}}
+.app img{{width:64px;height:64px;border-radius:14.5px;border:.5px solid #333;flex:none}}
 .meta{{flex:1;min-width:0}}
-.meta b{{display:block;font-size:17px;font-weight:600}}
-.meta span{{display:block;font-size:14px;color:#8E8E93;line-height:1.5}}
-.stars{{color:#8E8E93;font-size:12px;direction:ltr;text-align:right}}
-.get{{background:#1C1C1E;color:#0A84FF;font-weight:800;font-size:15px;border-radius:16px;height:30px;padding:0 20px;display:flex;align-items:center;font-family:-apple-system,"Noto Sans",sans-serif}}
+.meta b{{display:block;font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.meta span{{display:block;font-size:13px;color:#8E8E93;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.get{{background:#1C1C1E;color:#0A84FF;font-weight:800;font-size:15px;border-radius:15px;height:30px;width:74px;display:flex;align-items:center;justify-content:center;flex:none}}
 .row{{display:flex;gap:8px;margin-top:14px}}
-.row img{{flex:1;width:0;border-radius:12px;border:.5px solid #333}}
-.cap{{color:#8E8E93;font-size:13px;margin:10px 4px 0}}
-.tabs{{position:absolute;bottom:0;left:0;right:0;height:84px;background:rgba(22,22,24,.95);border-top:.5px solid #333;display:flex;justify-content:space-around;padding-top:8px;font-size:10px;color:#8E8E93;font-family:-apple-system,"Noto Sans",sans-serif}}
+.row img{{flex:1;width:0;border-radius:10px;border:.5px solid #333}}
+.tabs{{position:absolute;bottom:0;left:0;right:0;height:84px;background:rgba(22,22,24,.95);border-top:.5px solid #333;display:flex;justify-content:space-around;padding-top:8px;font-size:10px;color:#8E8E93}}
 .tabs .on{{color:#0A84FF}}
 </style></head><body>
 <div class="sb"><span>9:41</span>{I['status']}</div>
 <div class="top"><div class="sf">{I['search']}<span>مآتم البحرين</span></div><span class="cancel">إلغاء</span></div>
-<div class="res"><div class="app"><img src="data:image/png;base64,{icon}"><div class="meta"><b>لوكيشن المآتم | MatamMaps</b><span>دليل مآتم البحرين وطريقك إليها</span><span style="font-size:12px">التنقل</span></div><div class="get">تحميل</div></div>
-<div class="row"><img src="shot-1.png"><img src="shot-2.png"><img src="shot-3.png"></div>
-<p class="cap">أول ثلاث صور تظهر في نتائج البحث، لذلك وضعنا أهم المزايا فيها.</p></div>
+<div class="res"><div class="app"><img src="data:image/png;base64,{icon}"><div class="meta"><b>{NAME}</b><span>{SUB}</span></div><div class="get">تحميل</div></div>
+<div class="row"><img src="shot-1.png"><img src="shot-2.png"><img src="shot-3.png"></div></div>
 <div class="tabs"><span>اليوم</span><span>الألعاب</span><span>التطبيقات</span><span>Arcade</span><span class="on">البحث</span></div>
 </body></html>"""
 open(f"{out}/preview.html", "w").write(prev)
