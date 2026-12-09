@@ -123,7 +123,7 @@ These pages live in the public repo `iAlMosawi/matammaps` and go live once GitHu
 | What's New | Not shown for 1.0 |
 
 ### Screenshots
-Upload the five files in `appstore/screenshots/iphone-6.9/` (1320 × 2868, the iPhone 16/17 Pro Max size). App Store Connect scales them for smaller iPhones, so no other sizes are required. The app is iPhone-only, so no iPad screenshots.
+Upload the five files in `appstore/screenshots/iphone-6.9/` (1320 × 2868) to the **6.9" display** slot. If App Store Connect shows the **6.1"/6.3"** slot instead, use `appstore/screenshots/iphone-6.3/` (1206 × 2622). App Store Connect scales them for smaller iPhones, so no other sizes are required. The app is iPhone-only, so no iPad screenshots.
 
 Order: 01 Home → 02 Search → 03 Area → 04 Route → 05 Light mode.
 
