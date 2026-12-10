@@ -9,7 +9,7 @@ Pages (privacy, support, marketing) are in this public repo and served by GitHub
 
 | Field | Value |
 |---|---|
-| Name (30) | `Matam & Masjid: مآتم ومساجد` (27). The app is called **Matam & Masjid** (name under the icon). If search cuts it off on smaller iPhones, use just `Matam & Masjid` |
+| Name (30) | `Matam & Masjid` (14). Kept short so it shows in full in search; `Matam & Masjid: مآتم ومساجد` gets cut to "Matam & Masjid: مآتم…" on a 6.1"/6.3" iPhone. The Arabic words are in the subtitle |
 | Subtitle (30) | `مآتم ومساجد البحرين وطرقها` (26) |
 | Bundle ID | `com.matammaps.app` |
 | SKU | whatever you used when creating the record (e.g. `matammaps-001`) |
@@ -123,11 +123,11 @@ These pages live in the public repo `iAlMosawi/matammaps` and go live once GitHu
 | What's New | Not shown for 1.0 |
 
 ### Screenshots
-Upload the five files in `appstore/screenshots/iphone-6.9/` (1320 × 2868) to the **6.9" display** slot. If App Store Connect shows the **6.1"/6.3"** slot instead, use `appstore/screenshots/iphone-6.3/` (1206 × 2622). App Store Connect scales them for smaller iPhones, so no other sizes are required. iPad 13" screenshots (2064 × 2752) are in `appstore/screenshots/ipad-13/`, if App Store Connect asks for them.
+Upload the six files in `appstore/screenshots/iphone-6.9/` (1320 × 2868) to the **6.9" display** slot. If App Store Connect shows the **6.1"/6.3"** slot instead, use `appstore/screenshots/iphone-6.3/` (1206 × 2622). App Store Connect scales them for smaller iPhones, so no other sizes are required. iPad 13" screenshots (2064 × 2752) are in `appstore/screenshots/ipad-13/`, if App Store Connect asks for them.
 
 Order: 01 Home → 02 Search → 03 Area → 04 Route → 05 Light mode.
 
-`appstore/search-result.png` shows how the listing will look in App Store search on a 6.1"/6.3" iPhone (393 pt wide, measured: name 102 pt and subtitle at 13 pt both fit the ~190 pt text area) (icon, name, subtitle, first three screenshots); `search-result-preview.png` is the same on a full phone screen. `appstore/header.png` is a wide banner for the website and social posts. The App Store doesn't show a header in search results; it shows the icon, name, subtitle and the first three screenshots, so the screenshot headlines are sized (45 pt on the canvas) to stay readable as small thumbnails.
+`appstore/search-result.png` shows how the listing will look in App Store search on a 6.1"/6.3" iPhone (393 pt wide; name and subtitle both fit the ~190 pt text area) (icon, name, subtitle, first three screenshots); `search-result-preview.png` is the same on a full phone screen. `appstore/header.png` is a wide banner for the website and social posts. The App Store doesn't show a header in search results; it shows the icon, name, subtitle and the first three screenshots, so the screenshot headlines are sized (45 pt on the canvas) to stay readable as small thumbnails.
 
 ### Creative assets (Apple's new product page header and search results art)
 Specs from Apple's [Creative assets specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications). No alpha channel in either file.
