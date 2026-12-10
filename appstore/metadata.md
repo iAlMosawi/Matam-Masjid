@@ -9,8 +9,8 @@ Pages (privacy, support, marketing) are in this public repo and served by GitHub
 
 | Field | Value |
 |---|---|
-| Name (30) | `لوكيشن المآتم` (13). Kept short so it shows in full in search results; a longer name is cut to "لوكيشن المآتم \| Mat…" on a normal iPhone |
-| Subtitle (30) | `دليل مآتم البحرين وطريقك إليها` (30) |
+| Name (30) | `Matam & Masjid: مآتم ومساجد` (27). The app is called **Matam & Masjid** (name under the icon). If search cuts it off on smaller iPhones, use just `Matam & Masjid` |
+| Subtitle (30) | `مآتم ومساجد البحرين وطرقها` (26) |
 | Bundle ID | `com.matammaps.app` |
 | SKU | whatever you used when creating the record (e.g. `matammaps-001`) |
 | Primary language | Arabic |
@@ -22,8 +22,8 @@ Pages (privacy, support, marketing) are in this public repo and served by GitHub
 ### English (U.K. or U.S.) localization: add it so English searches find the app
 | Field | Value |
 |---|---|
-| Name | `MatamMaps` (9). Short for the same reason |
-| Subtitle | `Find and drive to any majlis` (28) |
+| Name | `Matam & Masjid` (14) |
+| Subtitle | `Matams & Mosques in Bahrain` (27) |
 
 ---
 
